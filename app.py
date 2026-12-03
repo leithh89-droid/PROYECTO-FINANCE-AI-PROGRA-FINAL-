@@ -1,3 +1,12 @@
+import db
+
+try:
+  db.iniciar_db()
+except Exception:
+  pass 
+
+
+
 """FinanzAI - interfaz en Streamlit (MVP).
 
 Vista unica con:
