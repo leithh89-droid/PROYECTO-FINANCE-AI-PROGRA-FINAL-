@@ -1,0 +1,24 @@
+# ============================================================
+# FinanzAI - Configuracion de Streamlit
+# Tema: verde oscuro, blanco y gris claro (minimalista)
+# ============================================================
+
+[theme]
+base = "light"
+primaryColor = "#0B3D2E"            # verde profundo: marca y acentos
+backgroundColor = "#F5F7F6"         # gris muy claro: fondo
+secondaryBackgroundColor = "#FFFFFF" # blanco: tarjetas y sidebar
+textColor = "#1B1F1D"               # casi negro: texto
+font = "sans serif"
+
+[server]
+address = "127.0.0.1"               # solo accesible desde esta maquina
+port = 8501
+headless = false
+
+[browser]
+gatherUsageStats = false            # sin telemetria
+
+[client]
+showErrorDetails = "full"           # util durante el desarrollo
+toolbarMode = "minimal"

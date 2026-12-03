@@ -1,5 +1,36 @@
+# Entorno virtual (nunca se versiona)
 venv/
-__pycache__/
-*.pyc
+.venv/
+
+# Secretos y variables de entorno
 .env
+.env.*
+!.env.example
+
+# Datos locales: base de datos, respaldos, temporales
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Herramientas y pruebas
 .pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Editores y sistema
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
